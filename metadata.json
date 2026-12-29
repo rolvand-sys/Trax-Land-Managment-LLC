@@ -1,0 +1,10 @@
+{
+  "name": "Trax Land Management LLC",
+  "description": "Trax Land Management LLC | Forestry Mulching, Land Clearing, Storm Cleanup & Driveway Resurfacing — Manatee, Sarasota & Charlotte Counties, FL\nVenice, FL · (941) 451-9113 · Traxlandmanagement@gmail.com\nForestry Mulching • Land Clearing • Storm Preparation & Clean Up • Driveway Resurfacing",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

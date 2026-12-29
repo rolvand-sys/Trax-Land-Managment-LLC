@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@source not "../docs";
+@source not "../dist";
+
+:root {
+  /* Primary: Trax Olive Green (#788535) */
+  --cv-primary: #788535;
+  --cv-primary-dark: #596424;
+  --cv-primary-ink: #434C1A;
+
+  /* Secondary: Trax Earth Brown (#827351) */
+  --cv-accent: #827351;
+  --cv-accent-light: #C8B994;
+  --cv-gray: #595241;
+  --cv-sage: #788535;
+  --cv-sage-soft: #E5E7D3;
+  --cv-light-green: #C6D18B;
+
+  /* Dark Earth Surfaces */
+  --cv-dark-surface: #221E15;
+  --cv-dark-card: #2E291D;
+
+  /* Tertiary: Trax Cream (#EEECDF) */
+  --cv-canvas: #EEECDF;
+  --cv-surface: #FAF9F4;
+  --cv-border: #D4CEBA;
+  --cv-ink: #221F17;
+  --cv-muted: #544D3D;
+}
+
+@theme {
+  --font-display: "DM Serif Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--cv-canvas);
+    color: var(--cv-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.wood-grain-band {
+  background-color: var(--cv-dark-surface);
+  background-image:
+    radial-gradient(ellipse at 16% 18%, rgba(120, 133, 53, 0.28) 0%, transparent 56%),
+    radial-gradient(ellipse at 86% 80%, rgba(130, 115, 81, 0.24) 0%, transparent 54%);
+}
+
+@keyframes voiceBar {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.45in;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #221F17 !important;
+  }
+}
